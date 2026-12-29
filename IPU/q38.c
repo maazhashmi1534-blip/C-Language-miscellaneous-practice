@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main(void) {
+    int a, b, temp;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    while (b) {
+        temp = b;
+        b = a % b;
+        a = temp;
+    }
+
+    printf("GCD is: %d\n", a);
+
+    return 0;
+}
